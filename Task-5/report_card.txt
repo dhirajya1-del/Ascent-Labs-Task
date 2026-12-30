@@ -1,0 +1,30 @@
+========== STUDENT REPORT CARDS ==========
+Maximum Marks: 500
+
+Student Name: Rahul
+Total Marks: 433/500
+Percentage: 86.60%
+Grade: A
+----------------------------------------
+Student Name: Amit
+Total Marks: 365/500
+Percentage: 73.00%
+Grade: B
+----------------------------------------
+Student Name: Priya
+Total Marks: 464/500
+Percentage: 92.80%
+Grade: A+
+----------------------------------------
+Student Name: Neha
+Total Marks: 300/500
+Percentage: 60.00%
+Grade: C
+----------------------------------------
+Student Name: Karan
+Total Marks: 187/500
+Percentage: 37.40%
+Grade: F
+----------------------------------------
+
+Total valid students: 5
